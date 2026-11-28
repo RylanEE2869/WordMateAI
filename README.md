@@ -1,0 +1,2 @@
+# WordMateAI
+Android learning assistant
